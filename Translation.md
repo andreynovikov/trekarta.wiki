@@ -7,7 +7,7 @@ The main principle that should be observed during translation is term consistenc
 - data source (named collection of places, tracks and routes)
 - location
 - gauge (indicator of speed, track, elevation, etc)
-- navigate to... (move to destination directly): do not use words similar to _route_ as it is reserved for future use, if you have difficulties with translation use something derivative from 'direct to...'
+- navigate to... (move to destination directly): do not use words similar to _route_ as it is reserved for future use, if you have difficulties with translation use some derivative from 'direct to...'
 - route to... (move to destination with guidance)
 
 Important notes:
