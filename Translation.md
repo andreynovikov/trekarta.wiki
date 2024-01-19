@@ -1,4 +1,4 @@
-The main principle that should be observed during translation is term consistency. For instance 'place' (a point created by user) should be named 'place' everywhere, not point, POI or something else. Main Trekarta terms are:
+The main principle that should be observed during translation is term consistency. For instance 'place' (in your local language) should be named 'place' everywhere, not point, POI or something else. Main Trekarta terms are:
 - place (map object created by user)
 - amenity (map object provided my map source)
 - map object (map object provided by third party, e.g. plugin)
