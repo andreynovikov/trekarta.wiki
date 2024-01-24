@@ -14,4 +14,4 @@ Important notes:
 - actions (text written on buttons) are almost always verbs
 - pay attention to placeholders (`%` symbols followed by letters) - their quantity, type and position should be left intact
 
-Translation is managed with () but also can be contributed through pull request.
+Translation is managed with [Transifex](https://app.transifex.com/andreynovkov/trekarta/) but also can be contributed through pull request.
